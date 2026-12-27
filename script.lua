@@ -2,10 +2,6 @@
 -- Nazuna Nanakusa Scripts
 local Players = game:GetService("Players")
 local player = Players.LocalPlayer
-if game.PlaceId ~= 99730577020422 then
-    player:Kick("Este script no es para este juego!")
-    return
-end
 
 local ContentProvider = game:GetService("ContentProvider")
 local TweenService = game:GetService("TweenService")
